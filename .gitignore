@@ -22,7 +22,7 @@ next.config.ts
 package-lock.json
 package.json
 postcss.config.mjs
-README.md
+
 tsconfig.json
 # Logs
 *.log
@@ -34,4 +34,6 @@ tsconfig.json
 # OS
 .DS_Store
 Thumbs.db
+
+Documentacion/ImagenesApp
 
