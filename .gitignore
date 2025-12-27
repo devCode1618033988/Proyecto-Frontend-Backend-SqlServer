@@ -1,0 +1,37 @@
+# .NET
+bin/
+.config/
+Migrations/
+Properties/
+obj/
+Backend.csproj
+appsettings.json
+appsettings.Development.json
+Backend.http
+ProyectoLuzNet.sln
+
+# Node
+node_modules/
+.next/
+mode_modules/
+public/
+.env
+.env.local
+eslint.config.mjs
+next.config.ts
+package-lock.json
+package.json
+postcss.config.mjs
+README.md
+tsconfig.json
+# Logs
+*.log
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
