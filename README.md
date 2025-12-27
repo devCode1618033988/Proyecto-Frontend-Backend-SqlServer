@@ -35,7 +35,7 @@ El proyecto está dividido en frontend y backend desacoplados.
 ## Capturas de la aplicación
 
 ### Pantalla de Login
-![Login](./Documentacion/ImagenesApp/login.png)
+![Login](./Documentacion/ImagenesApp/login.jpg)
 
 ### Registro
 ![Registro](./Documentacion/ImagenesApp/registro.jpg)
@@ -59,4 +59,4 @@ El proyecto está dividido en frontend y backend desacoplados.
 ![Buscar conversion](./Documentacion/ImagenesApp/buscar%20conversiones.jpg)
 
 ### Buscar subneteo
-![Buscar subneteo](./Documentacion/ImagenesApp/subneteo.jpg)
+![Buscar subneteo](./Documentacion/ImagenesApp/buscarsubneteos.jpg)
